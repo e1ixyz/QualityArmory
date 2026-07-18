@@ -274,7 +274,7 @@ public class QAMain extends JavaPlugin {
     }
 
     public static boolean isVersionHigherThan(int mainVersion, int secondVersion) {
-        return XReflection.supports(secondVersion);
+        return XReflection.supports(1, secondVersion);
     }
 
     public static void toggleNightvision(Player player, Gun g, boolean add) {

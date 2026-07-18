@@ -43,7 +43,7 @@ public class AimManager extends BukkitRunnable implements Listener {
 				if (p.isSprinting() && g.isEnableSwayRunModifier()) {
 					sway *= QAMain.swayModifier_Run;
 				}
-				if (XReflection.supports(9) && !QualityArmory.isIronSights(p.getInventory().getItemInMainHand())) {
+				if (XReflection.supports(1, 9) && !QualityArmory.isIronSights(p.getInventory().getItemInMainHand())) {
 					sway *= g.getSwayUnscopedMultiplier();
 				}
 			}
